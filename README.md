@@ -26,7 +26,7 @@ A modular OpenGL engine written in C++
 include(FetchContent)
 
 FetchContent_Declare(starlet_engine
-  GIT_REPOSITORY https://github.com/masonlet/starlet-engine.git 
+  GIT_REPOSITORY https://github.com/starlet-libs/engine.git
   GIT_TAG main
 )
 FetchContent_MakeAvailable(starlet_engine)
